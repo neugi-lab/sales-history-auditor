@@ -1,5 +1,18 @@
 # Sales History Auditor
 
+[![CI](https://github.com/neugi-lab/sales-history-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/neugi-lab/sales-history-auditor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-black.svg)](https://www.python.org/)
+[![SubQ Savant](https://img.shields.io/badge/SubQ-Savant-black.svg)](https://subq.ai/contextmax)
+[![Long context](https://img.shields.io/badge/long%20context-835%2C617%20tokens%20%C2%B7%205%2F5%20citations-black.svg)](#)
+
+[![Demo video poster](docs/demo-poster.jpg)](demo-video.mp4)
+
+**[Watch the demo video](demo-video.mp4)** · [NeuGI](https://neugi.com) · Built for the [SubQ Contextmaxxing](https://subq.ai/contextmax) contest
+
+> **Requirements:** Python 3.10+, standard library only for the offline demo and tests. No install step. A SubQ API key is needed only for a live run on your own corpus, and it is read from the environment, never stored in this repo.
+
+
 **835,617 prompt tokens. One context. Five contradictions, five verbatim
 citations verified 5/5.**
 
@@ -125,9 +138,7 @@ different model id, e.g. `subquadratic/subq-savant-1.4`).
 | `needle_bench.py` | Needle corpus builder + bench (`--live` for the model run) |
 | `test_auditor.py` | Regression suite on synthetic corpora |
 | `artifacts/` | Raw run artifacts behind every number above |
-| `SUBMISSION.md` | Contest entry text |
-| `VIDEO-SCRIPT.md` + `demo-video.mp4` | 75-second demo |
-| `X-POST.md` | Launch post draft |
+| `demo-video.mp4` | 75-second demo video |
 
 ## Honest limits
 
@@ -157,3 +168,16 @@ different model id, e.g. `subquadratic/subq-savant-1.4`).
 ## License
 
 MIT, see `LICENSE`. Copyright (c) 2026 NeuGI.
+
+## Contributing
+
+Issues and pull requests are welcome. Please keep claims reproducible:
+new numbers need a raw artifact or an offline command that regenerates
+them. See [CONTRIBUTING.md](CONTRIBUTING.md) and
+[SECURITY.md](SECURITY.md). Release history is in
+[CHANGELOG.md](CHANGELOG.md).
+
+## Citation
+
+If you use this work, cite the repository:
+`https://github.com/neugi-lab/sales-history-auditor` (NeuGI, 2026, MIT).
