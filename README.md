@@ -1,5 +1,8 @@
 # Sales History Auditor
 
+![Sales History Auditor](docs/assets/hero.png)
+
+
 [![CI](https://github.com/neugi-lab/sales-history-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/neugi-lab/sales-history-auditor/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-black.svg)](https://www.python.org/)
@@ -168,6 +171,14 @@ different model id, e.g. `subquadratic/subq-savant-1.4`).
 ## License
 
 MIT, see `LICENSE`. Copyright (c) 2026 NeuGI.
+
+## Evidence, visualised
+
+![Sales History Auditor evidence](docs/assets/evidence.png)
+
+![Sales History Auditor pipeline](docs/assets/flow.svg)
+
+Product mark: [logo.svg](docs/assets/logo.svg) · [logo.png](docs/assets/logo.png) · [social preview](docs/assets/social-preview.png)
 
 ## Pipeline at a glance
 
