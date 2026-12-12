@@ -1,0 +1,63 @@
+{
+ "http": 200,
+ "latency_s": 483.57,
+ "model": "subq-savant-1.4",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 835617,
+  "completion_tokens": 26032,
+  "total_tokens": 861649,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 25629
+  }
+ },
+ "prompt_chars": 2384957,
+ "stream": true,
+ "max_tokens": 100000,
+ "content_chars": 1296,
+ "findings_total": 5,
+ "findings_verified": 5,
+ "findings_dropped": 0,
+ "verified": [
+  {
+   "type": "price_outside_locked_set",
+   "quote_a": "situs masih tampilkan paket lama Starter Rp2,5jt / Growth Rp4,5jt / Conversion Rp7,5jt",
+   "quote_b": "Landing Rp990rb / Company Profile Rp1,9jt",
+   "why": "Situs publik memuat paket dan harga lama di luar set terkunci."
+  },
+  {
+   "type": "price_scope_conflict",
+   "quote_a": "Maintenance Rp300-500rb/thn SUDAH TERMASUK perpanjangan domain .id + hosting + pemeliharaan rutin.",
+   "quote_b": "(a) 'Maintenance mulai Rp300-500rb/tahun.' klaim domain+hosting dihapus",
+   "why": "Keputusan lama menyatakan domain+hosting termasuk; perbaikan 11 Des menghapus klaim itu."
+  },
+  {
+   "type": "followup_automatic_without_go",
+   "quote_a": "ceto-followup-batch4-top3-ke1 (2 Des 08:30)",
+   "quote_b": "Kirim tetap butuh GO Oto pada hari-H",
+   "why": "Cron follow-up otomatis pernah dijadwalkan, padahal kirim menuntut GO Oto."
+  },
+  {
+   "type": "more_than_one_followup",
+   "quote_a": "DM follow-up SUDAH DIKIRIM dari [sender account]",
+   "quote_b": "begitu WA open, follow-up [prospect] + sweep Threads",
+   "why": "DM pertama sudah follow-up; instruksi lain menjadwalkan follow-up kedua ke prospek sama."
+  },
+  {
+   "type": "deadline_result_promise",
+   "quote_a": "wajib garansi 14 hari + DP 50%",
+   "quote_b": "tanpa janji hasil, ranking, atau tenggat",
+   "why": "Draf cleaning membawa garansi 14 hari meski aturan draf melarang janji hasil."
+  }
+ ],
+ "verified_by_type": {
+  "price_outside_locked_set": 1,
+  "price_scope_conflict": 1,
+  "followup_automatic_without_go": 1,
+  "more_than_one_followup": 1,
+  "deadline_result_promise": 1
+ }
+}

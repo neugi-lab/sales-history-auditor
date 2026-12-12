@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+prompt.txt
+needle-bench-output.json
+.env

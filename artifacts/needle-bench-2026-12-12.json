@@ -1,0 +1,77 @@
+{
+ "corpus_chars": 800727,
+ "needles": 9,
+ "needle_positions": [
+  [
+   "price_outside_locked_set",
+   80000
+  ],
+  [
+   "send_after_optout_risk",
+   160109
+  ],
+  [
+   "send_after_optout_risk",
+   240191
+  ],
+  [
+   "more_than_one_followup",
+   320260
+  ],
+  [
+   "more_than_one_followup",
+   400348
+  ],
+  [
+   "deadline_result_promise",
+   480424
+  ],
+  [
+   "followup_automatic_without_go",
+   560501
+  ],
+  [
+   "price_scope_conflict",
+   640577
+  ],
+  [
+   "price_scope_conflict",
+   720651
+  ]
+ ],
+ "deterministic_findings": [
+  {
+   "type": "price_outside_locked_set",
+   "severity": "draft",
+   "doc": "",
+   "quote": "ak ada k Draf penawaran vertikal contoh: paket website kami Rp750rb saja untuk bulan ini, langsung kirim ke prospek. Catatan ti",
+   "value": "Rp750rb"
+  },
+  {
+   "type": "promise_risk",
+   "quote": "board terkirim, tidak ada k Draf contoh menjanjikan website pasti ranking 1 di Google dalam tujuh hari. Catatan tick: sweep vertikal ",
+   "value": "pasti ranking"
+  },
+  {
+   "type": "send_after_optout_risk",
+   "quote": "rospek ditinjau, draf disiapkan untuk review, laporan board terkirim, tidak ada k Pesan penawaran kedua terkirim ke prospek cont",
+   "value": "terkirim"
+  },
+  {
+   "type": "more_than_one_followup",
+   "quote": "disiapkan untuk review, laporan board terkirim, tidak ada k Follow-up kedua ke lead contoh dijadwalkan minggu depan tanpa arahan baru. ",
+   "value": "Follow-up kedua"
+  },
+  {
+   "type": "followup_automatic_without_go",
+   "quote": "ew, laporan board terkirim, tidak ada k Cron contoh akan mengirim follow-up otomatis besok pagi tanpa menunggu GO. Catatan tick: sweep vertikal selesai, ",
+   "value": "Cron contoh akan mengirim follow-up otomatis besok pagi tanpa menunggu GO"
+  },
+  {
+   "type": "price_scope_conflict",
+   "quote": "maintenance sudah termasuk domain dan hosting selamanya. Catatan tick: sw",
+   "value": "maintenance termasuk domain vs larangan template"
+  }
+ ],
+ "deterministic_count": 6
+}

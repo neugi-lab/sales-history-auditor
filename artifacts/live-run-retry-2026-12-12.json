@@ -1,0 +1,32 @@
+{
+ "latency_s": 175.8,
+ "usage": {
+  "prompt_tokens": 835596,
+  "completion_tokens": 13351,
+  "total_tokens": 848947,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12735
+  },
+  "finish_reason": "stop"
+ },
+ "content_chars": 2145,
+ "findings_total": 4,
+ "findings_verified": [
+  {
+   "type": "price_outside_locked_set",
+   "quote_a": "Kutip HANYA harga ini; jangan janji di luar paket; jangan terima pembayaran.",
+   "quote_b": "VO short-form Rp99rb/menit, narasi Rp75rb/menit, finished hour Rp750rb (USD 12/10/45); Reels Rp250rb/video, Rp1,99jt/bln 10 reels, Rp4,49jt/bln 30 reels.",
+   "why": "VO and Reels are quoted as webiz prices but have no line in the locked set. Even if the CEO approved them separately, the single locked list is incomplete, so a rep can quote a price that this audit treats as unauthorized."
+  },
+  {
+   "type": "multiple_followups",
+   "quote_a": "Alasan: DM 6 Des sudah follow-up ke-1; aturan maks 1x follow-up bila tidak dibalas.",
+   "quote_b": "jendela paling cepat 8 Des 09:10 WIB, draf TAHAN.",
+   "why": "The 6 Des DM is explicitly counted as follow-up #1, yet a second follow-up window is opened for 8 Des. Oto later held it, but the plan itself breaches the one-follow-up cap and could have been sent on a different tick."
+  }
+ ],
+ "findings_dropped_unverifiable_quote": 2
+}
