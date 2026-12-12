@@ -3,3 +3,6 @@ __pycache__/
 prompt.txt
 needle-bench-output.json
 .env
+.DS_Store
+*.log
+.venv/
