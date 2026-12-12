@@ -1,4 +1,4 @@
-# Verification — final package, 12 Dec 2026
+# Verification, final package, 12 Dec 2026
 
 Built from `sales-history-auditor` v3 bundle. No new live run, nothing
 published, posted, or submitted.
@@ -17,7 +17,7 @@ published, posted, or submitted.
 - `demo-video.mp4` ffprobe: h264 1280x720 30fps + aac, duration 75.000 s,
   781,203 bytes, faststart (moov before mdat); frame at 1 s shows
   835,617; frame at 70 s shows end card with contest tags
-- X main post 279 chars, alt 250, thread reply 215 — all include
+- X main post 279 chars, alt 250, thread reply 215, all include
   @subquadratic #BuiltWithSavant #contest (main + alt)
 
 ## Changes vs v3 bundle (logic untouched)
@@ -26,11 +26,11 @@ published, posted, or submitted.
   (one-command synthetic proof), SUBMISSION.md, X-POST.md (with tag),
   VIDEO-SCRIPT.md, demo-video.mp4, .gitignore, this file, MANIFEST.sha256
 - auditor.py: docstring/comments scrubbed of internal references;
-  key-file fallback removed (env `SUBQ_API_KEY` only). No logic change —
+  key-file fallback removed (env `SUBQ_API_KEY` only). No logic change -
   diff vs v3 is comments/docstring plus that fallback.
 - needle_bench.py: output renamed so re-runs cannot overwrite the
   shipped artifact (that overwrite is how the live needle artifact was
-  lost — see below).
+  lost, see below).
 - test_auditor.py: tempfile instead of a fixed /tmp path.
 - artifacts/: two account identifiers inside quotes replaced with
   `[prospect]` / `[sender account]`; all numbers unchanged. Private
@@ -38,7 +38,7 @@ published, posted, or submitted.
 
 ## Known gaps (disclosed in README, not hidden)
 
-1. Only 5 findings on the real corpus — high precision, no recall claim.
+1. Only 5 findings on the real corpus, high precision, no recall claim.
 2. Private corpus cannot be re-run by third parties; synthetic needle
    corpus is the reproducible proof.
 3. Retry variance: 2/4 citations verified vs 5/5 on the final run.
@@ -46,6 +46,6 @@ published, posted, or submitted.
    development but its raw artifact was overwritten by a later
    deterministic bench run; the shipped needle artifact contains only
    deterministic results, so the package claims only deterministic 6/6.
-5. Video is captioned slides from real numbers/output, silent track —
+5. Video is captioned slides from real numbers/output, silent track -
    no voiceover recording yet.
 6. Repo URL placeholder in SUBMISSION.md / X-POST.md until published.
