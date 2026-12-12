@@ -1,11 +1,11 @@
-# Contest submission — Sales History Auditor
+# Contest submission, Sales History Auditor
 
 Status: prepared, NOT submitted. Publication, posting, and submission are
 gated by the project owner. Deadline 16 Dec 2026, 14:59 WIB.
 
 ## Entry fields (copy-ready)
 
-**Title:** Sales History Auditor — 835,617 tokens of sales history in one
+**Title:** Sales History Auditor, 835,617 tokens of sales history in one
 context, every finding proven verbatim
 
 **Category:** Document Intelligence
@@ -21,12 +21,12 @@ live between documents: an old package price still quoted after prices
 were locked, a follow-up scheduled after the one-follow-up rule, a scope
 claim a later template banned. Keyword search finds mentions, not
 contradictions. Chunked retrieval (RAG) structurally breaks the
-long-range pairs that matter — the two halves land in different chunks
+long-range pairs that matter, the two halves land in different chunks
 and are never reasoned over together.
 
 **How it uses Savant / long context:** The whole history (760 documents,
 2,384,957 characters after redacting 24 secret-like lines) goes into ONE
-`subq-savant-1.4` prompt — 835,617 prompt tokens, 861,649 total. A
+`subq-savant-1.4` prompt, 835,617 prompt tokens, 861,649 total. A
 deterministic local layer runs first as a floor (locked-price, opt-out,
 second follow-up, automatic send, scope conflict, promise checks,
 classified by document type). The model layer then reasons over the
@@ -42,7 +42,7 @@ empty).
 - Live run, real corpus: 835,617 prompt tokens, 5 findings, citations
   verified 5/5, dropped 0, HTTP 200, latency 483.57 s.
 - Retry, same corpus: 835,596 prompt tokens, 4 findings, verified 2,
-  dropped 2 — unverifiable quotes never reached the report.
+  dropped 2, unverifiable quotes never reached the report.
 - Synthetic needle bench, reproducible from code in one command
   (`python3 demo.py`): 800,727 characters, 9 needles ~80,000 characters
   apart, 6/6 contradiction classes.
