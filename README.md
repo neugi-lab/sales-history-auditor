@@ -5,7 +5,7 @@ citations verified 5/5.**
 
 An auditor that packs an entire sales operation's document history into a
 single SubQ Savant 1.4 context and finds contradictions whose two halves
-were written weeks apart — then refuses to report any finding it cannot
+were written weeks apart, then refuses to report any finding it cannot
 prove with an exact quote from the corpus.
 
 Built for the SubQ Contextmaxxing contest, Document Intelligence track,
@@ -75,7 +75,7 @@ environment and never printed.
 |---|---|---|---|---|
 | Live, real corpus (760 docs, 2,384,957 chars after redacting 24 secret-like lines) | 835,617 | 861,649 | 5 | 5/5, dropped 0 |
 | Retry, same corpus | 835,596 | 848,947 | 4 | 2/4, dropped 2 |
-| Needle bench, synthetic (800,727 chars, 9 needles, 6 classes) | — (deterministic) | — | 6 | 6/6 classes |
+| Needle bench, synthetic (800,727 chars, 9 needles, 6 classes) |, (deterministic) |, | 6 | 6/6 classes |
 
 Raw artifacts: `artifacts/live-run-2026-12-12.json`,
 `artifacts/live-run-retry-2026-12-12.json`,
@@ -93,7 +93,7 @@ rule.
 
 The retry verifying only 2/4 is a feature demonstration, not a failure
 to hide: unverifiable quotes never reach the report. That rejection is
-the product — an audit you can trust because it shows its evidence, or
+the product, an audit you can trust because it shows its evidence, or
 stays silent.
 
 Parameter lesson, proven the hard way: SubQ reasoning cannot be disabled
@@ -152,8 +152,8 @@ different model id, e.g. `subquadratic/subq-savant-1.4`).
   a negation guard suppressed the maintenance scope-conflict needle
   (deterministic recall 5/6 from the shipped code). Fixed by scoping
   negation to the governing words, regression tests added, recall back
-  to 6/6 — that history is why `test_auditor.py` exists.
+  to 6/6, that history is why `test_auditor.py` exists.
 
 ## License
 
-MIT — see `LICENSE`. Copyright (c) 2026 NeuGI.
+MIT, see `LICENSE`. Copyright (c) 2026 NeuGI.
